@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caling AI Studio</title>
+<style>
+:root{--bg:#080b18;--panel:#11182b;--text:#f5f7ff;--muted:#aab5d0;--cyan:#43e5ff;--purple:#9b6cff}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#24204c 0,transparent 35%),var(--bg);color:var(--text);line-height:1.8}
+.wrap{max-width:1050px;margin:auto;padding:22px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #29314b;padding-bottom:16px}
+.logo{font-weight:bold;font-size:21px;color:var(--cyan);direction:ltr}.nav a{color:var(--text);text-decoration:none;margin:0 8px}
+.hero{padding:70px 0 48px;text-align:center}.tag{color:var(--cyan);letter-spacing:2px;direction:ltr}.hero h1{font-size:clamp(32px,6vw,58px);line-height:1.35;margin:12px 0}.hero h1 span{color:var(--cyan)}.hero p{color:var(--muted);max-width:650px;margin:12px auto 26px}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--cyan),var(--purple));color:#08101d;padding:11px 22px;border-radius:12px;text-decoration:none;font-weight:bold}
+section{margin:35px 0}.section-title{text-align:center;font-size:27px;margin-bottom:20px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}.card{background:linear-gradient(145deg,#151d33,#0e1426);border:1px solid #283653;border-radius:17px;padding:20px}.card h3{margin-top:0;color:var(--cyan)}.card p{color:var(--muted);margin-bottom:0}
+form{max-width:680px;margin:auto;background:var(--panel);border:1px solid #2a3554;border-radius:18px;padding:22px}
+label{display:block;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #35415f;background:#090f20;color:white;font:inherit}textarea{min-height:110px;resize:vertical}
+.note{color:var(--muted);font-size:13px}.submit{margin-top:16px;border:0;cursor:pointer;font:inherit;width:100%}
+footer{text-align:center;color:var(--muted);border-top:1px solid #29314b;padding:25px;margin-top:45px}
+@media(max-width:600px){.wrap{padding:16px}.hero{padding:48px 0 30px}.nav a{margin:0 4px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <div class="logo">✦ CALING AI STUDIO</div>
+  <nav><a href="#services">خدمات</a><a href="#gallery">نمونه‌کارها</a><a href="#order">ثبت سفارش</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="tag">DREAM • DESIGN • CREATE</div>
+  <h1>ایده‌ات را به <span>تصویر</span> تبدیل کن</h1>
+  <p>در Caling AI Studio برای ایده‌های شما طرح‌های خلاقانه با کمک هوش مصنوعی آماده می‌کنیم؛ از تصویرهای گیمینگ تا پوستر و طراحی محصول.</p>
+  <a class="btn" href="#order">ثبت درخواست طراحی</a>
+</section>
+<section id="services">
+  <h2 class="section-title">خدمات ما</h2>
+  <div class="cards">
+    <article class="card"><h3>طراحی گیمینگ</h3><p>تصویر پروفایل، بنر و پوستر با حال‌وهوای بازی‌ها.</p></article>
+    <article class="card"><h3>طراحی لوگو</h3><p>ایده‌پردازی برای لوگو و هویت بصری پروژه‌ها.</p></article>
+    <article class="card"><h3>پوستر و تبلیغات</h3><p>طرح‌های تبلیغاتی و پوسترهای خلاقانه.</p></article>
+    <article class="card"><h3>تصاویر هنری</h3><p>تصاویر فانتزی، سینمایی و مفهومی بر اساس توضیحات شما.</p></article>
+  </div>
+</section>
+<section id="gallery">
+  <h2 class="section-title">نمونه‌کارها</h2>
+  <div class="cards">
+    <article class="card"><h3>CYBER GAMING</h3><p>طرح مفهومی گیمینگ با نورهای نئونی آبی و بنفش.</p></article>
+    <article class="card"><h3>PRODUCT VISUAL</h3><p>ایده‌ی تصویر تبلیغاتی محصول با پس‌زمینه‌ی مدرن.</p></article>
+    <article class="card"><h3>FANTASY WORLD</h3><p>فضای هنری فانتزی با نورپردازی سینمایی.</p></article>
+  </div>
+  <p class="note" style="text-align:center">این بخش فعلاً نمونه‌ی نمایشی است و می‌توان بعداً تصاویر واقعی را جایگزین کرد.</p>
+</section>
+<section id="order">
+  <h2 class="section-title">ثبت سفارش</h2>
+  <form id="orderForm">
+    <label for="name">نام شما</label><input id="name" required placeholder="نام یا نام مستعار">
+    <label for="kind">نوع تصویر</label><select id="kind"><option>تصویر گیمینگ</option><option>لوگو</option><option>پوستر تبلیغاتی</option><option>تصویر هنری</option><option>مورد دیگر</option></select>
+    <label for="style">سبک و رنگ دلخواه</label><input id="style" placeholder="مثلاً نئونی، آبی و بنفش">
+    <label for="count">تعداد تصویر</label><select id="count"><option>۱</option><option>۲</option><option>۳</option><option>۴ یا بیشتر</option></select>
+    <label for="details">توضیحات ایده</label><textarea id="details" required placeholder="ایده‌ات را با جزئیات توضیح بده..."></textarea>
+    <label for="contact">راه ارتباطی</label><input id="contact" required placeholder="ایمیل یا راه ارتباطی موردنظر">
+    <button class="btn submit" type="submit">آماده‌سازی متن سفارش</button>
+    <p class="note">توجه: این نسخه نمایشی است؛ فرم هنوز سفارش را به سرور ارسال یا در پنل مدیریت ذخیره نمی‌کند. برای فعال شدن ثبت سفارش آنلاین باید پایگاه داده و بخش مدیریت راه‌اندازی شود.</p>
+  </form>
+</section>
+</main>
+<footer>© Caling AI Studio — DREAM • DESIGN • CREATE</footer>
+</div>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const data={name:document.getElementById('name').value,kind:document.getElementById('kind').value,style:document.getElementById('style').value,count:document.getElementById('count').value,details:document.getElementById('details').value,contact:document.getElementById('contact').value};
+ const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n');
+ const blob=new Blob([body],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='caling-order.txt';a.click();URL.revokeObjectURL(url);
+ alert('متن سفارش روی دستگاهت دانلود شد. این نسخه هنوز سفارش را آنلاین ارسال نمی‌کند.');
+});
+</script>
+</body></html>
